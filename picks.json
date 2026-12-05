@@ -1,118 +1,254 @@
 {
- "updatedAt": "2026-12-04T09:47:07+01:00",
+ "updatedAt": "2026-12-05T10:08:00+01:00",
  "days": [
+  {
+   "date": "2026-12-05",
+   "generatedAt": "2026-12-05T10:05:00+01:00",
+   "summary": "8 tipov: 4 futbal, 3 NHL, 1 NBA. Najviac stojí za pozornosť Villarreal doma a Devils v Pittsburghu; futbalové tipy sú hlavne na menej gólov (model čaká tichšie zápasy, než ráta trh). Vynechal som zápasy nováčikov (málo dát) a Lazio–Atalanta, kde model a forma tímov nesedia; v NBA sú v okne len 2 zápasy.",
+   "method": "ESPN API (rozpisy, výsledky, kurzy DraftKings, tabuľka a zranenia NBA), NHL API (tabuľka, splity domáci/vonku, L10), football-data.co.uk (Dixon-Coles 2025/26–2026/27 s xG, kurzy Betfair Exchange), Daily Faceoff (pravdepodobní brankári); p = 50 % model + 50 % trh bez marže.",
+   "picks": [
+    {
+     "id": "fut-vil-rso-1",
+     "sport": "futbal",
+     "league": "La Liga",
+     "start": "2026-12-05T18:30:00+01:00",
+     "home": "Villarreal",
+     "away": "Real Sociedad",
+     "market": "1 – výhra Villarreal",
+     "period": "riadny hrací čas",
+     "p": 0.594,
+     "refOdds": 1.87,
+     "refSource": "football-data.co.uk (Betfair Exchange)",
+     "confidence": 2,
+     "reason": "Villarreal má lepšie xG (25,3 vs 16,9 inkasované), Sociedad pustila 31 gólov a xGA 25,8; model dáva domácim ~65 %, trh 53 %."
+    },
+    {
+     "id": "fut-nap-lec-u25",
+     "sport": "futbal",
+     "league": "Serie A",
+     "start": "2026-12-05T20:45:00+01:00",
+     "home": "Napoli",
+     "away": "Lecce",
+     "market": "Menej ako 2,5 gólu",
+     "period": "riadny hrací čas",
+     "p": 0.453,
+     "refOdds": 2.52,
+     "refSource": "football-data.co.uk (Betfair Exchange)",
+     "confidence": 2,
+     "reason": "Neapol mal over 2,5 len v 5 z 13 zápasov a hrá kontrolovane; model čaká ~2,5 gólu, trh dáva under len 39 %."
+    },
+    {
+     "id": "fut-lil-aux-u25",
+     "sport": "futbal",
+     "league": "Ligue 1",
+     "start": "2026-12-05T17:15:00+01:00",
+     "home": "Lille",
+     "away": "Auxerre",
+     "market": "Menej ako 2,5 gólu",
+     "period": "riadny hrací čas",
+     "p": 0.522,
+     "refOdds": 2.04,
+     "refSource": "football-data.co.uk (Betfair Exchange)",
+     "confidence": 2,
+     "reason": "Lille má len 4 zápasy z 12 nad 2,5 a 10 inkasovaných gólov; Auxerre strieľa ~1,2 gólu. Model ~2,4 gólu."
+    },
+    {
+     "id": "fut-eve-ful-u25",
+     "sport": "futbal",
+     "league": "Premier League",
+     "start": "2026-12-06T15:00:00+01:00",
+     "home": "Everton",
+     "away": "Fulham",
+     "market": "Menej ako 2,5 gólu",
+     "period": "riadny hrací čas",
+     "p": 0.545,
+     "refOdds": 1.93,
+     "refSource": "football-data.co.uk (Betfair Exchange)",
+     "confidence": 2,
+     "reason": "Oba tímy strieľajú málo (Everton 14, Fulham 13 gólov v 13 zápasoch), Fulham remizoval 1:1 štyrikrát z 5; model čaká ~2,3 gólu."
+    },
+    {
+     "id": "nhl-njd-pit-2",
+     "sport": "NHL",
+     "league": "NHL",
+     "start": "2026-12-05T21:00:00+01:00",
+     "home": "Pittsburgh",
+     "away": "New Jersey",
+     "market": "2 – New Jersey (riadny čas)",
+     "period": "riadny hrací čas",
+     "p": 0.567,
+     "refOdds": 2.05,
+     "refSource": "odvodené z ESPN/DraftKings (ML −148 + total) bez marže",
+     "confidence": 2,
+     "reason": "Devils idú šesť výhier po sebe (21-8-0), Pittsburgh 10-16-2 a v bránke asi Silovs (.876) proti Hellebuyckovi (.911). Brankári ešte nepotvrdení."
+    },
+    {
+     "id": "nhl-cbj-nsh-1",
+     "sport": "NHL",
+     "league": "NHL",
+     "start": "2026-12-05T20:00:00+01:00",
+     "home": "Nashville",
+     "away": "Columbus",
+     "market": "1 – Nashville (riadny čas)",
+     "period": "riadny hrací čas",
+     "p": 0.512,
+     "refOdds": 2.19,
+     "refSource": "odvodené z ESPN/DraftKings (ML −130 + total) bez marže",
+     "confidence": 1,
+     "reason": "Nashville doma 53:42 v skóre, Columbus strieľa len 2,5 gólu na zápas; Saros (.915) vs Talbot (.906), oboch ešte nepotvrdili."
+    },
+    {
+     "id": "nhl-uta-lak-o55",
+     "sport": "NHL",
+     "league": "NHL",
+     "start": "2026-12-06T04:00:00+01:00",
+     "home": "Los Angeles",
+     "away": "Utah",
+     "market": "Viac ako 5,5 gólu",
+     "period": "riadny hrací čas",
+     "p": 0.657,
+     "refOdds": 1.7,
+     "refSource": "odvodené z ESPN/DraftKings (total 6,5) bez marže",
+     "confidence": 1,
+     "reason": "Utah má vonku skóre 59:72 v 18 zápasoch, LA doma inkasuje 3,7 gólu; obaja pravdepodobní brankári pod .890. Model ~7 gólov za 60 min."
+    },
+    {
+     "id": "nba-mem-por-h35",
+     "sport": "NBA",
+     "league": "NBA",
+     "start": "2026-12-06T04:00:00+01:00",
+     "home": "Portland",
+     "away": "Memphis",
+     "market": "Hendikep Memphis +3,5",
+     "period": "vrátane predĺženia",
+     "p": 0.55,
+     "refOdds": 1.89,
+     "refSource": "ESPN/DraftKings (MEM +3,5 −112)",
+     "confidence": 1,
+     "reason": "Bilancie sú takmer rovnaké (+7,0 vs +6,4 bodu), Portlandu chýba Lillard aj Sharpe a Holiday je otázny; model vidí skôr vyrovnaný zápas."
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "generatedAt": "2026-12-04T09:46:50+01:00",
-   "summary": "7 tipov: 5 futbal, 1 NHL, 1 NBA. Najzaujímavejšie: over 2,5 Bologna – Rím a výhra Lipska. Malý program NBA (2 zápasy) a NHL (4), kde väčšina trhov bez hodnoty; Toulouse – PSG a Monza – Como som vynechal, lebo model podceňuje PSG/Como a nováčikovi chýbajú dáta z minulej sezóny.",
    "method": "ESPN API (rozpisy, kurzy DraftKings, tabuľky a zranenia NBA), NHL API (tabuľka, splity, L10, štatistiky brankárov, rozpisy B2B), football-data.co.uk (Dixon-Coles 2025/26–2026/27, góly + xG), Daily Faceoff (brankári); p = 50 % model + 50 % trh bez marže.",
    "picks": [
     {
-     "id": "fut-ala-esp-u25",
-     "sport": "futbal",
-     "league": "La Liga",
-     "start": "2026-12-04T21:00:00+01:00",
-     "home": "Alavés",
      "away": "Espanyol",
+     "confidence": 2,
+     "home": "Alavés",
+     "id": "fut-ala-esp-u25",
+     "league": "La Liga",
      "market": "Menej ako 2,5 gólu",
-     "period": "riadny hrací čas",
      "p": 0.592,
+     "period": "riadny hrací čas",
+     "reason": "Espanyol hrá na nízke skóre (len 1 zo 14 zápasov nad 3,5, xG ~1,0 na oboch stranách); model čaká ~2,2 gólu, trh over mierne preceňuje.",
      "refOdds": 1.69,
      "refSource": "ESPN/DraftKings (u2,5 −145)",
-     "confidence": 2,
-     "reason": "Espanyol hrá na nízke skóre (len 1 zo 14 zápasov nad 3,5, xG ~1,0 na oboch stranách); model čaká ~2,2 gólu, trh over mierne preceňuje."
+     "sport": "futbal",
+     "start": "2026-12-04T21:00:00+01:00",
+     "result": "lost",
+     "score": "2:2"
     },
     {
-     "id": "fut-bol-rom-o25",
-     "sport": "futbal",
-     "league": "Serie A",
-     "start": "2026-12-04T20:45:00+01:00",
-     "home": "Bologna",
      "away": "AS Roma",
+     "confidence": 2,
+     "home": "Bologna",
+     "id": "fut-bol-rom-o25",
+     "league": "Serie A",
      "market": "Viac ako 2,5 gólu",
-     "period": "riadny hrací čas",
      "p": 0.57,
+     "period": "riadny hrací čas",
+     "reason": "Rím strieľa 3,1 gólu na zápas (xG 2,5), 10 z 13 zápasov nad 2,5; Bologna má xG 1,6 doma. Model ~3,2 gólu, trh čaká menej.",
      "refOdds": 1.83,
      "refSource": "ESPN/DraftKings (o2,5 −120)",
-     "confidence": 2,
-     "reason": "Rím strieľa 3,1 gólu na zápas (xG 2,5), 10 z 13 zápasov nad 2,5; Bologna má xG 1,6 doma. Model ~3,2 gólu, trh čaká menej."
+     "sport": "futbal",
+     "start": "2026-12-04T20:45:00+01:00",
+     "result": "lost",
+     "score": "1:0"
     },
     {
-     "id": "fut-che-liv-u35",
-     "sport": "futbal",
-     "league": "Premier League",
-     "start": "2026-12-05T13:30:00+01:00",
-     "home": "Chelsea",
      "away": "Liverpool",
+     "confidence": 2,
+     "home": "Chelsea",
+     "id": "fut-che-liv-u35",
+     "league": "Premier League",
      "market": "Menej ako 3,5 gólu",
-     "period": "riadny hrací čas",
      "p": 0.599,
+     "period": "riadny hrací čas",
+     "reason": "Liverpool pustí málo (xGA 1,17), Chelsea má xG len 1,3; model ~3,1 gólu a under 3,5 ~63 %, trh dáva 57 %.",
      "refOdds": 1.67,
      "refSource": "ESPN/DraftKings (u3,5 −150)",
-     "confidence": 2,
-     "reason": "Liverpool pustí málo (xGA 1,17), Chelsea má xG len 1,3; model ~3,1 gólu a under 3,5 ~63 %, trh dáva 57 %."
+     "sport": "futbal",
+     "start": "2026-12-05T13:30:00+01:00"
     },
     {
-     "id": "fut-rbl-m05-1",
-     "sport": "futbal",
-     "league": "Bundesliga",
-     "start": "2026-12-05T15:30:00+01:00",
-     "home": "RB Leipzig",
      "away": "Mainz",
+     "confidence": 2,
+     "home": "RB Leipzig",
+     "id": "fut-rbl-m05-1",
+     "league": "Bundesliga",
      "market": "1 – výhra RB Leipzig",
-     "period": "riadny hrací čas",
      "p": 0.661,
+     "period": "riadny hrací čas",
+     "reason": "Lipsko má xG 2,75 na zápas, Mainz inkasuje 2,1 gólu; Dixon-Coles dáva domácim ~70 %, trh po odrátaní marže 62 %.",
      "refOdds": 1.5,
      "refSource": "ESPN/DraftKings (−200)",
-     "confidence": 2,
-     "reason": "Lipsko má xG 2,75 na zápas, Mainz inkasuje 2,1 gólu; Dixon-Coles dáva domácim ~70 %, trh po odrátaní marže 62 %."
-    },
-    {
-     "id": "fut-fcu-hsv-u25",
      "sport": "futbal",
-     "league": "Bundesliga",
-     "start": "2026-12-05T15:30:00+01:00",
-     "home": "Union Berlin",
-     "away": "Hamburg",
-     "market": "Menej ako 2,5 gólu",
-     "period": "riadny hrací čas",
-     "p": 0.505,
-     "refOdds": 2.0,
-     "refSource": "ESPN/DraftKings (u2,5 +100)",
-     "confidence": 1,
-     "reason": "Oba útoky slabé (Union 0,8, Hamburg 0,9 gólu na zápas); model ~2,5 gólu. Obrany sú však deravé, preto len nízka istota."
+     "start": "2026-12-05T15:30:00+01:00"
     },
     {
-     "id": "nhl-chi-stl-h15",
-     "sport": "NHL",
-     "league": "NHL",
-     "start": "2026-12-05T02:00:00+01:00",
-     "home": "St. Louis",
-     "away": "Chicago",
-     "market": "Hendikep Chicago +1,5",
+     "away": "Hamburg",
+     "confidence": 1,
+     "home": "Union Berlin",
+     "id": "fut-fcu-hsv-u25",
+     "league": "Bundesliga",
+     "market": "Menej ako 2,5 gólu",
+     "p": 0.505,
      "period": "riadny hrací čas",
+     "reason": "Oba útoky slabé (Union 0,8, Hamburg 0,9 gólu na zápas); model ~2,5 gólu. Obrany sú však deravé, preto len nízka istota.",
+     "refOdds": 2,
+     "refSource": "ESPN/DraftKings (u2,5 +100)",
+     "sport": "futbal",
+     "start": "2026-12-05T15:30:00+01:00"
+    },
+    {
+     "away": "Chicago",
+     "confidence": 1,
+     "home": "St. Louis",
+     "id": "nhl-chi-stl-h15",
+     "league": "NHL",
+     "market": "Hendikep Chicago +1,5",
      "p": 0.554,
+     "period": "riadny hrací čas",
+     "reason": "Chicago má formu 7-2-1 v L10, St. Louis doma priemerné; Blues sú podľa trhu príliš veľkí favoriti. Riziko: CHI hrá 2. zápas za sebou, chytá asi Commesso.",
      "refOdds": 1.87,
      "refSource": "ESPN/DraftKings (puck line CHI +1,5 −115)",
-     "confidence": 1,
-     "reason": "Chicago má formu 7-2-1 v L10, St. Louis doma priemerné; Blues sú podľa trhu príliš veľkí favoriti. Riziko: CHI hrá 2. zápas za sebou, chytá asi Commesso."
+     "sport": "NHL",
+     "start": "2026-12-05T02:00:00+01:00",
+     "result": "lost",
+     "score": "3:0"
     },
     {
-     "id": "nba-phi-atl-ml",
-     "sport": "NBA",
-     "league": "NBA",
-     "start": "2026-12-05T01:00:00+01:00",
-     "home": "Atlanta",
      "away": "Philadelphia",
+     "confidence": 1,
+     "home": "Atlanta",
+     "id": "nba-phi-atl-ml",
+     "league": "NBA",
      "market": "Víťaz vrátane predĺženia – Atlanta",
-     "period": "vrátane predĺženia",
      "p": 0.554,
+     "period": "vrátane predĺženia",
+     "reason": "Philadelphii chýba Jaylen Brown, Atlanta má lepší bodový rozdiel (+3,1 vs +2,1) a domácu palubovku; model čaká Atlantu o ~4 body.",
      "refOdds": 1.99,
      "refSource": "ESPN/DraftKings (−101)",
-     "confidence": 1,
-     "reason": "Philadelphii chýba Jaylen Brown, Atlanta má lepší bodový rozdiel (+3,1 vs +2,1) a domácu palubovku; model čaká Atlantu o ~4 body."
+     "sport": "NBA",
+     "start": "2026-12-05T01:00:00+01:00",
+     "result": "won",
+     "score": "107:98"
     }
-   ]
+   ],
+   "summary": "7 tipov: 5 futbal, 1 NHL, 1 NBA. Najzaujímavejšie: over 2,5 Bologna – Rím a výhra Lipska. Malý program NBA (2 zápasy) a NHL (4), kde väčšina trhov bez hodnoty; Toulouse – PSG a Monza – Como som vynechal, lebo model podceňuje PSG/Como a nováčikovi chýbajú dáta z minulej sezóny."
   },
   {
    "date": "2026-12-03",
@@ -131,10 +267,10 @@
      "reason": "Spurs doma pustia málo (GA 0,92/zápas), Fulham strieľa len ~1 gól na zápas; Dixon-Coles čaká ~2,0 gólu, xG ~2,4 – trh over preceňuje.",
      "refOdds": 2.16,
      "refSource": "football-data.co.uk (Betfair burza, max. kurz bookmakerov 2,10)",
-     "sport": "futbal",
-     "start": "2026-12-03T21:00:00+01:00",
      "result": "won",
-     "score": "1:1"
+     "score": "1:1",
+     "sport": "futbal",
+     "start": "2026-12-03T21:00:00+01:00"
     },
     {
      "away": "NY Islanders",
@@ -148,10 +284,10 @@
      "reason": "Flyers inkasujú 3,4 gólu na zápas, Sorokin (.912) má navrch nad Wollom (.889); trh berie zápas ako vyrovnaný. Brankári nepotvrdení.",
      "refOdds": null,
      "refSource": "DraftKings cez ESPN len vrátane predĺženia (NYI 1,93)",
-     "sport": "NHL",
-     "start": "2026-12-04T01:30:00+01:00",
      "result": "won",
-     "score": "2:3"
+     "score": "2:3",
+     "sport": "NHL",
+     "start": "2026-12-04T01:30:00+01:00"
     },
     {
      "away": "Minnesota",
@@ -165,10 +301,10 @@
      "reason": "Wild majú skóre 108:73 a vonku strieľajú 3,5 gólu, Wallstedt (.916) vs. Kuemper (.891); model dáva výhru v 60 min ~58 %, trh ~48 %.",
      "refOdds": null,
      "refSource": "DraftKings cez ESPN len vrátane predĺženia (MIN 1,70)",
-     "sport": "NHL",
-     "start": "2026-12-04T04:00:00+01:00",
      "result": "won",
-     "score": "3:5"
+     "score": "3:5",
+     "sport": "NHL",
+     "start": "2026-12-04T04:00:00+01:00"
     },
     {
      "away": "Columbus",
@@ -182,10 +318,10 @@
      "reason": "Carolina 21-3-3 so skóre 111:58 a 5 výhrami za sebou, Columbus v L10 3 výhry a 32 inkasovaných; model čaká rozdiel ~2 gólov.",
      "refOdds": 1.93,
      "refSource": "ESPN / DraftKings (puck line)",
-     "sport": "NHL",
-     "start": "2026-12-04T01:00:00+01:00",
      "result": "lost",
-     "score": "2:3"
+     "score": "2:3",
+     "sport": "NHL",
+     "start": "2026-12-04T01:00:00+01:00"
     },
     {
      "away": "Utah",
@@ -199,10 +335,10 @@
      "reason": "Utah 5-17 a bez Markkanena aj Jacksona Jr.; Portland +6,2 bodu na zápas aj bez Lillarda. Model po úprave na absencie ~+14,8.",
      "refOdds": 1.95,
      "refSource": "ESPN / DraftKings",
-     "sport": "NBA",
-     "start": "2026-12-04T04:00:00+01:00",
      "result": "lost",
-     "score": "118:109"
+     "score": "118:109",
+     "sport": "NBA",
+     "start": "2026-12-04T04:00:00+01:00"
     },
     {
      "away": "Cleveland",
@@ -216,10 +352,10 @@
      "reason": "Bulls dostávajú 121,5 bodu na zápas, obe obrany slabé; projekcia ~243 aj po znížení za Powella. Harden otázny – preto nižšia dôvera.",
      "refOdds": 1.89,
      "refSource": "ESPN / DraftKings",
-     "sport": "NBA",
-     "start": "2026-12-04T02:00:00+01:00",
      "result": "lost",
-     "score": "104:116"
+     "score": "104:116",
+     "sport": "NBA",
+     "start": "2026-12-04T02:00:00+01:00"
     },
     {
      "away": "Washington",
@@ -233,10 +369,10 @@
      "reason": "Miami strieľa 118,6 a inkasuje 117,3, Washington inkasuje 116; projekcia ~235 bodov. Hrozí však ľahší záver pri veľkom vedení.",
      "refOdds": 1.91,
      "refSource": "ESPN / DraftKings",
-     "sport": "NBA",
-     "start": "2026-12-04T01:30:00+01:00",
      "result": "won",
-     "score": "125:121"
+     "score": "125:121",
+     "sport": "NBA",
+     "start": "2026-12-04T01:30:00+01:00"
     }
    ],
    "summary": "7 tipov: 1 futbal (Tottenham – Fulham under 2,5; ostatné ligy hrajú až v piatok večer mimo okna), 3 NHL a 3 NBA. Najzaujímavejšie: Minnesota a Islanders v riadnom čase. Brankári NHL ani zostavy ešte nie sú potvrdené; Over vo Vegas – Utah Mammoth som vynechal pre neistotu v bránke Utahu po zápase deň predtým."
@@ -258,10 +394,10 @@
      "reason": "Sunderland hrá veľmi zavreté zápasy (0:0, 1:0, 0:2), model čaká len ~2,6 gólu, trh dáva over priveľkú šancu.",
      "refOdds": 2.4,
      "refSource": "football-data.co.uk (max. kurz)",
-     "sport": "futbal",
-     "start": "2026-12-02T20:30:00+01:00",
      "result": "lost",
-     "score": "2:1"
+     "score": "2:1",
+     "sport": "futbal",
+     "start": "2026-12-02T20:30:00+01:00"
     },
     {
      "away": "Arsenal",
@@ -275,10 +411,10 @@
      "reason": "Arsenal vyhráva tesne a málo inkasuje (1:0, 0:1), model ~2,4 gólu; over v PL tento rok padá menej, než trh čaká.",
      "refOdds": 2.05,
      "refSource": "football-data.co.uk (max. kurz)",
-     "sport": "futbal",
-     "start": "2026-12-02T21:15:00+01:00",
      "result": "won",
-     "score": "1:1"
+     "score": "1:1",
+     "sport": "futbal",
+     "start": "2026-12-02T21:15:00+01:00"
     },
     {
      "away": "Leeds United",
@@ -292,10 +428,10 @@
      "reason": "City tento rok nie je gólový stroj (1:1, 2:2, 0:1), Leeds bráni slušne; model 2,8 gólu vs. trh vyššie.",
      "refOdds": 2.4,
      "refSource": "football-data.co.uk (max. kurz)",
-     "sport": "futbal",
-     "start": "2026-12-02T20:30:00+01:00",
      "result": "won",
-     "score": "2:0"
+     "score": "2:0",
+     "sport": "futbal",
+     "start": "2026-12-02T20:30:00+01:00"
     },
     {
      "away": "Brighton",
@@ -309,10 +445,10 @@
      "reason": "Model hodnotí tímy takmer rovnako, trh favorizuje Bournemouth viac; neprehra Brightonu má mierny náskok.",
      "refOdds": null,
      "refSource": "",
-     "sport": "futbal",
-     "start": "2026-12-02T21:15:00+01:00",
      "result": "won",
-     "score": "0:0"
+     "score": "0:0",
+     "sport": "futbal",
+     "start": "2026-12-02T21:15:00+01:00"
     },
     {
      "away": "Pittsburgh Penguins",
@@ -326,10 +462,10 @@
      "reason": "Pittsburgh má bilanciu 9-16-2 a slabé brankárske čísla, Blues doma lepší; brankári zatiaľ nepotvrdení.",
      "refOdds": null,
      "refSource": "",
-     "sport": "NHL",
-     "start": "2026-12-03T02:00:00+01:00",
      "result": "lost",
-     "score": "2:3"
+     "score": "2:3",
+     "sport": "NHL",
+     "start": "2026-12-03T02:00:00+01:00"
     },
     {
      "away": "Winnipeg Jets",
@@ -343,10 +479,10 @@
      "reason": "Utahu chýba Sergačev, Schmaltz aj Marino a Cooley je otázny; tímy sú inak vyrovnané, trh Utah preceňuje.",
      "refOdds": null,
      "refSource": "",
-     "sport": "NHL",
-     "start": "2026-12-03T03:30:00+01:00",
      "result": "lost",
-     "score": "6:5 pn (5:5 po 60 min)"
+     "score": "6:5 pn (5:5 po 60 min)",
+     "sport": "NHL",
+     "start": "2026-12-03T03:30:00+01:00"
     },
     {
      "away": "Orlando Magic",
@@ -360,10 +496,10 @@
      "reason": "Orlando bez Banchera a Isaaca, Dallas má lepšie bodové skóre a domácu palubovku; trh to zohľadňuje málo.",
      "refOdds": 1.88,
      "refSource": "ESPN / DraftKings",
-     "sport": "NBA",
-     "start": "2026-12-03T02:00:00+01:00",
      "result": "lost",
-     "score": "96:104"
+     "score": "96:104",
+     "sport": "NBA",
+     "start": "2026-12-03T02:00:00+01:00"
     },
     {
      "away": "Charlotte Hornets",
@@ -377,10 +513,10 @@
      "reason": "Charlotte 5-14 a bez Schrödera a Knueppela, Boston oddýchnutý; model čaká výhru o ~18 bodov.",
      "refOdds": 1.88,
      "refSource": "ESPN / DraftKings",
-     "sport": "NBA",
-     "start": "2026-12-03T01:30:00+01:00",
      "result": "lost",
-     "score": "105:99"
+     "score": "105:99",
+     "sport": "NBA",
+     "start": "2026-12-03T01:30:00+01:00"
     },
     {
      "away": "Los Angeles Lakers",
@@ -394,10 +530,10 @@
      "reason": "Pelicans dostávajú veľa bodov, Lakers kompletní a útočne silní; projekcia ~237 bodov.",
      "refOdds": 1.88,
      "refSource": "ESPN / DraftKings",
-     "sport": "NBA",
-     "start": "2026-12-03T02:00:00+01:00",
      "result": "won",
-     "score": "123:129"
+     "score": "123:129",
+     "sport": "NBA",
+     "start": "2026-12-03T02:00:00+01:00"
     }
    ],
    "summary": "9 tipov: 4 futbal (Premier League, prevažne under 2,5 – over v PL tento rok padá menej, než trh čaká), 2 NHL a 3 NBA. Vynechal som Tampu (chýba Kučerov, Hedman, Hagel), Hull (nováčik, málo dát) a NBA zápasy s veľkými absenciami (DET, PHI, MIN)."
@@ -1654,201 +1790,6 @@
     }
    ],
    "summary": "9 tipov: 4 futbal (nedeľa), 2 NHL a 3 NBA (noc na pondelok). Najzaujímavejšie sú under 2,5 v Getafe–Atlético a Hull–Brighton. Vynechali sme OKC, Golden State a Miami (veľa zranení, model ich nevidí) a pri NHL nie sú potvrdení brankári."
-  },
-  {
-   "date": "2026-11-21",
-   "generatedAt": "2026-11-21T09:47:43+01:00",
-   "method": "Futbal: Dixon-Coles na výsledkoch football-data.co.uk (2025/26 + 2026/27) a kurzy Betfair/priemer; NHL: api-web.nhle.com tabuľka + ESPN kurzy DraftKings; NBA: výsledky, zranenia a kurzy z ESPN API.",
-   "picks": [
-    {
-     "away": "Brest",
-     "confidence": 2,
-     "home": "Strasbourg",
-     "id": "fut-str-bre-o25",
-     "league": "Ligue 1",
-     "market": "Viac ako 2,5 gólu",
-     "p": 0.659,
-     "period": "riadny hrací čas",
-     "reason": "Model čaká ~3,7 gólu; Strasbourg má v sezóne 18:22 a Brest strieľa doma aj vonku. Trh dáva over ~58 %.",
-     "refOdds": 1.67,
-     "refSource": "max. kurz (football-data)",
-     "result": "lost",
-     "score": "0:1",
-     "sport": "futbal",
-     "start": "2026-11-21T20:45:00+01:00"
-    },
-    {
-     "away": "Udinese",
-     "confidence": 2,
-     "home": "Bologna",
-     "id": "fut-bol-udi-o25",
-     "league": "Serie A",
-     "market": "Viac ako 2,5 gólu",
-     "p": 0.562,
-     "period": "riadny hrací čas",
-     "reason": "Udinese inkasuje 2,3 gólu na zápas, Serie A je tento rok výrazne gólovejšia. Trh ešte pri 50 %.",
-     "refOdds": 1.91,
-     "refSource": "max. kurz (football-data)",
-     "result": "lost",
-     "score": "1:1",
-     "sport": "futbal",
-     "start": "2026-11-22T15:00:00+01:00"
-    },
-    {
-     "away": "Genoa",
-     "confidence": 2,
-     "home": "Sassuolo",
-     "id": "fut-sas-gen-o25",
-     "league": "Serie A",
-     "market": "Viac ako 2,5 gólu",
-     "p": 0.566,
-     "period": "riadny hrací čas",
-     "reason": "Sassuolo má v 11 zápasoch skóre 16:29, jeho zápasy sú otvorené. Model dáva over 62 %, trh 51 %.",
-     "refOdds": 1.91,
-     "refSource": "max. kurz (football-data)",
-     "result": "lost",
-     "score": "0:2",
-     "sport": "futbal",
-     "start": "2026-11-22T15:00:00+01:00"
-    },
-    {
-     "away": "Mainz",
-     "confidence": 1,
-     "home": "Augsburg",
-     "id": "fut-aug-mai-10",
-     "league": "Bundesliga",
-     "market": "10",
-     "p": 0.654,
-     "period": "riadny hrací čas",
-     "reason": "Tímy sú v tabuľke vedľa seba (9 a 10 b.), trh však favorizuje hostí. Model dáva domácim aspoň remízu 71 %.",
-     "refOdds": null,
-     "refSource": "",
-     "result": "won",
-     "score": "3:1",
-     "sport": "futbal",
-     "start": "2026-11-22T15:30:00+01:00"
-    },
-    {
-     "away": "Torino",
-     "confidence": 2,
-     "home": "Napoli",
-     "id": "fut-nap-tor-o25",
-     "league": "Serie A",
-     "market": "Viac ako 2,5 gólu",
-     "p": 0.612,
-     "period": "riadny hrací čas",
-     "reason": "Model čaká ~3,3 gólu (Napoli ~2,2). Torino v posledných 5 zápasoch trikrát inkasovalo 2–3 góly.",
-     "refOdds": 1.7,
-     "refSource": "max. kurz (football-data)",
-     "result": "lost",
-     "score": "1:0",
-     "sport": "futbal",
-     "start": "2026-11-21T20:45:00+01:00"
-    },
-    {
-     "away": "Washington Capitals",
-     "confidence": 1,
-     "home": "Boston Bruins",
-     "id": "nhl-wsh-bos-ml",
-     "league": "NHL",
-     "market": "Víťaz vrátane predĺženia – Boston",
-     "p": 0.586,
-     "period": "vrátane predĺženia",
-     "reason": "Washington prehral 4× za sebou a má veľmi slabé % zákrokov (.862). Boston doma 43:31. Brankári nepotvrdení.",
-     "refOdds": 1.83,
-     "refSource": "DraftKings (ESPN)",
-     "result": "won",
-     "score": "7:5",
-     "sport": "NHL",
-     "start": "2026-11-22T01:00:00+01:00"
-    },
-    {
-     "away": "Anaheim Ducks",
-     "confidence": 1,
-     "home": "Utah Mammoth",
-     "id": "nhl-ana-uta-ml",
-     "league": "NHL",
-     "market": "Víťaz vrátane predĺženia – Anaheim",
-     "p": 0.458,
-     "period": "vrátane predĺženia",
-     "reason": "Utah má z posledných 10 len 3 výhry, Anaheim strieľa 3,7 gólu na zápas. Trh Utah nadhodnocuje.",
-     "refOdds": 2.36,
-     "refSource": "DraftKings (ESPN)",
-     "result": "lost",
-     "score": "3:2",
-     "sport": "NHL",
-     "start": "2026-11-22T03:00:00+01:00"
-    },
-    {
-     "away": "Minnesota Wild",
-     "confidence": 2,
-     "home": "Vancouver Canucks",
-     "id": "nhl-min-van-h15",
-     "league": "NHL",
-     "market": "Hendikep Minnesota −1,5",
-     "p": 0.545,
-     "period": "riadny hrací čas",
-     "reason": "Minnesota 8-0-2 v posledných 10, Vancouver 5-18-1 a 105 inkasovaných gólov. Výhra o 2+ je reálna.",
-     "refOdds": 1.89,
-     "refSource": "DraftKings puckline (ESPN)",
-     "result": "lost",
-     "score": "4:3 sn",
-     "sport": "NHL",
-     "start": "2026-11-22T04:00:00+01:00"
-    },
-    {
-     "away": "New Orleans Pelicans",
-     "confidence": 1,
-     "home": "San Antonio Spurs",
-     "id": "nba-no-sa-o2275",
-     "league": "NBA",
-     "market": "Viac ako 227,5 bodu",
-     "p": 0.575,
-     "period": "vrátane predĺženia",
-     "reason": "New Orleans hrá 2. zápas za sebou a inkasuje veľa (145, 142, 126). Model čaká ~234 bodov.",
-     "refOdds": 1.91,
-     "refSource": "DraftKings (ESPN)",
-     "result": "lost",
-     "score": "114:91",
-     "sport": "NBA",
-     "start": "2026-11-22T02:00:00+01:00"
-    },
-    {
-     "away": "Portland Trail Blazers",
-     "confidence": 1,
-     "home": "New York Knicks",
-     "id": "nba-por-ny-h55",
-     "league": "NBA",
-     "market": "Hendikep Portland +5,5",
-     "p": 0.571,
-     "period": "vrátane predĺženia",
-     "reason": "Portland (10-5) patrí k najlepším podľa rozdielu skóre; Knicks bez Clarksona. Sledujte, či hrá Avdija.",
-     "refOdds": 1.85,
-     "refSource": "DraftKings (ESPN)",
-     "result": "won",
-     "score": "97:96",
-     "sport": "NBA",
-     "start": "2026-11-22T01:30:00+01:00"
-    },
-    {
-     "away": "LA Clippers",
-     "confidence": 1,
-     "home": "Dallas Mavericks",
-     "id": "nba-lac-dal-h55",
-     "league": "NBA",
-     "market": "Hendikep Dallas −5,5",
-     "p": 0.529,
-     "period": "vrátane predĺženia",
-     "reason": "Clippers (4-10) stále bez Ingrama a Beala, model čaká výhru Dallasu o ~7. Washington (DAL) otázny.",
-     "refOdds": 1.91,
-     "refSource": "DraftKings (ESPN)",
-     "result": "won",
-     "score": "110:100",
-     "sport": "NBA",
-     "start": "2026-11-22T02:00:00+01:00"
-    }
-   ],
-   "summary": "11 tipov: 5 futbal (sobota večer a nedeľa do 15:30), 3 NHL a 3 NBA (dnes v noci). Väčšina futbalových tipov sú overy – Serie A a Bundesliga sú tento rok gólovejšie, model sme na to upravili. Vynechali sme zápasy nováčikov a Celtics (Tatum a White otázni); pri NHL nie sú potvrdení brankári."
   }
  ]
 }
